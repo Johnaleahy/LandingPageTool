@@ -1,0 +1,295 @@
+@font-face {
+  font-family: "Palmore";
+  src: url("https://immediac.blob.core.windows.net/properhairclubweb/fonts/PalmoreRegular.woff")
+    format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #1c2b40;
+  --bg-deeper: #112138;
+  --text: #f9efde;
+  --muted: #cdc8be;
+  --gold: #cf9e54;
+  --gold-hover: #d9aa67;
+  --gold-text: #3b2606;
+  --border: #49576c;
+  --focus: #f6ca7d;
+  --max-width: 68rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 60px;
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Raleway", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: radial-gradient(circle at 80% 0%, #22344e 0%, var(--bg) 45%, #0f1c2f 100%);
+}
+
+.landing {
+  min-height: 100vh;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--gold);
+  color: var(--gold-text);
+  padding: var(--space-2) var(--space-3);
+  z-index: 100;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  left: var(--space-3);
+  top: var(--space-3);
+}
+
+.site-header {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-3) var(--space-3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand {
+  font-family: "Palmore", Georgia, serif;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo {
+  display: block;
+  height: 6.4rem;
+  width: auto;
+}
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-3) var(--space-6);
+}
+
+.hero,
+.social-proof,
+.benefits,
+.application {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  margin-top: var(--space-3);
+  background-color: rgba(17, 33, 56, 0.75);
+  backdrop-filter: blur(2px);
+}
+
+.hero {
+  background-image: linear-gradient(rgba(12, 19, 30, 0.72), rgba(12, 19, 30, 0.72));
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin: var(--space-2) 0 var(--space-3);
+  font-family: "Palmore", Georgia, serif;
+  font-size: clamp(2rem, 8vw, 4.25rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--text);
+}
+
+.subhead {
+  margin: 0;
+  color: var(--text);
+  max-width: 44ch;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  margin-top: var(--space-4);
+}
+
+.btn {
+  display: inline-block;
+  border-radius: var(--radius-pill);
+  border: 0;
+  padding: 1rem 1.45rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.btn:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--gold-text);
+}
+
+.btn-primary:hover {
+  background: var(--gold-hover);
+}
+
+.cta-support {
+  margin: var(--space-2) 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.social-proof {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.proof-item {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+h2 {
+  margin: 0 0 var(--space-2);
+  font-family: "Palmore", Georgia, serif;
+  font-size: clamp(1.9rem, 6.5vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--gold);
+}
+
+.benefits ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.benefits li + li {
+  margin-top: var(--space-1);
+}
+
+.application-copy {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.lead-form {
+  display: grid;
+  gap: var(--space-2);
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  padding: 0.95rem 1.15rem;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg-deeper);
+}
+
+input::placeholder {
+  color: #b9b9b9;
+}
+
+.form-message {
+  min-height: 1.4em;
+  margin: var(--space-1) 0 0;
+  font-size: 0.9375rem;
+}
+
+.form-message.error {
+  color: #f1b0b0;
+}
+
+.form-message.success {
+  color: #a2e2b0;
+}
+
+@media (min-width: 48rem) {
+  .brand-logo {
+    height: 8.6rem;
+  }
+
+  .hero,
+  .application {
+    padding: var(--space-5);
+  }
+
+  .social-proof {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lead-form {
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+  }
+
+  .lead-form button,
+  .lead-form .form-message {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
